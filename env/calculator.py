@@ -8,9 +8,9 @@ def get_area(a, b):
 
 
 if __name__ == "__main__":
-    print("Введите a:")
+    print("Пожалуйста Введите a:")
     a = int(input())
-    print("Введите b:")
+    print("Пожалуйста Введите b:")
     b = int(input())
     print("c =", get_hypotenuse(a, b))
     print("S =", get_area(a, b))
